@@ -10,3 +10,11 @@ Sistema de gestión de cadena de suministro farmacéutica desarrollado con Node.
 **Technologies:** Node.js · Express · MySQL · Python · FastAPI · JWT · Jest
 
 [View repository](https://github.com/Ctesando-hub/Pharma-Supply-Manager)
+
+### Burnout Risk Prediction
+
+Proyecto de Machine Learning para analizar y clasificar el riesgo de burnout laboral. Incluye análisis exploratorio, preprocesamiento, pipelines, validación cruzada, entrenamiento y evaluación de modelos con Python y Scikit-learn.
+
+**Technologies:** Python · Pandas · NumPy · Scikit-learn · Matplotlib · Seaborn · Google Colab
+
+[View repository](https://github.com/Ctesando-hub/Burnout-Prediction)
